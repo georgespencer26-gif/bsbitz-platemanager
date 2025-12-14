@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Clear Inventory</title>
+</head>
+<body>
+    <h1>Clear Inventory Data</h1>
+    <button onclick="clearInventory()">Clear Inventory</button>
+    <p id="result"></p>
+    
+    <script>
+        function clearInventory() {
+            localStorage.removeItem('plateflow_inventory');
+            document.getElementById('result').textContent = 'Inventory data cleared! Please refresh the main app.';
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* B&S BiTz Brand Colors: #96EEB5 (green) and #BDBEC1 (grey) */
+    --background: 240 2% 35%;
+    --foreground: 0 0% 98%;
+
+    --card: 240 2% 42%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 240 2% 42%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 141 77% 76%;
+    --primary-foreground: 0 0% 10%;
+
+    --secondary: 240 2% 50%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 240 2% 50%;
+    --muted-foreground: 240 2% 80%;
+
+    --accent: 141 77% 76%;
+    --accent-foreground: 0 0% 10%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 240 2% 55%;
+    --input: 240 2% 48%;
+    --ring: 141 77% 76%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 240 2% 25%;
+    --sidebar-foreground: 240 2% 90%;
+    --sidebar-primary: 141 77% 76%;
+    --sidebar-primary-foreground: 0 0% 10%;
+    --sidebar-accent: 240 2% 35%;
+    --sidebar-accent-foreground: 0 0% 98%;
+    --sidebar-border: 240 2% 40%;
+    --sidebar-ring: 141 77% 76%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(141 77% 76%), hsl(141 77% 85%));
+    --gradient-card: linear-gradient(145deg, hsl(240 2% 44%), hsl(240 2% 38%));
+    --shadow-glow: 0 0 40px hsl(141 77% 76% / 0.4);
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* UK Number Plate Font */
+@font-face {
+  font-family: 'UKNumberPlate';
+  src: url('/Fonts/UKNumberPlate.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+.uk-plate-font {
+  font-family: 'UKNumberPlate', 'Courier New', monospace;
+  font-weight: normal;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-size: 1.25rem;
+  line-height: 1.2;
+}
+
+/* B&S BiTz Brand Font */
+@font-face {
+  font-family: 'NothingYouCouldDo';
+  src: url('/Fonts/Nothing_You_Could_Do/NothingYouCouldDo-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+.brand-font {
+  font-family: 'NothingYouCouldDo', cursive;
+  font-weight: normal;
+}

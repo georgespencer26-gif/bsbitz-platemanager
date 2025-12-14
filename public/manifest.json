@@ -1,0 +1,17 @@
+{
+  "name": "B&S Bitz - Plate Manager",
+  "short_name": "B&S Bitz",
+  "description": "Professional inventory management for number plate suppliers",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#424242",
+  "theme_color": "#7dd3a0",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
